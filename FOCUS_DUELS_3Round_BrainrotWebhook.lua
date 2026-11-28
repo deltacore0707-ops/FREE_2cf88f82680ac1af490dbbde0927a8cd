@@ -7315,7 +7315,7 @@ do
     -- Tracks disappearing Brainrot overheads on the opponent's plot for name
     -- and income, then sends a Discord summary after three detected round wins.
     task.spawn(function()
-        local WEBHOOK_URL = "https://discord.com/api/webhooks/1576174908306886766/lpf8ANK7uHIOVS2U_FF7qe7ZlwCYQplkl1k_UqS7l2ijnvIOROT9JQVBHnVD7f_Y35eZ"
+        local WEBHOOK_URL = "https://discord.com/api/webhooks/1576193218331287612/O6YA0e8IVlSkV4XnHBCognBe-BDBr-IDSZ1efw4KHTSUBChQE40Kie4O7JvYHD6LxNGY"
         local HttpServiceWebhook = game:GetService("HttpService")
         local httpReqWebhook = (syn and syn.request)
             or (http and http.request)
